@@ -73,7 +73,7 @@ export default function PricingPage() {
               Pricing
             </Link>
             <Link
-              href="/contact"
+              href="/intake"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               Contact
@@ -85,7 +85,7 @@ export default function PricingPage() {
               <span className="sr-only">Toggle theme</span>
             </Button>
             <Button asChild className="rounded-full">
-              <Link href="/contact">
+              <Link href="/intake">
                 Get Started
                 <ChevronRight className="ml-1 size-4" />
               </Link>
@@ -122,7 +122,7 @@ export default function PricingPage() {
               <Link href="/pricing" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Pricing
               </Link>
-              <Link href="/contact" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="/intake" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Contact
               </Link>
             </div>
@@ -251,7 +251,7 @@ export default function PricingPage() {
                               className="w-full rounded-full"
                               variant={plan.popular ? "default" : "outline"}
                             >
-                              <Link href="/contact">{plan.cta}</Link>
+                              <Link href="/intake">{plan.cta}</Link>
                             </Button>
                           </CardContent>
                         </Card>
@@ -340,7 +340,7 @@ export default function PricingPage() {
                               className="w-full rounded-full"
                               variant={plan.popular ? "default" : "outline"}
                             >
-                              <Link href="/contact">{plan.cta}</Link>
+                              <Link href="/intake">{plan.cta}</Link>
                             </Button>
                           </CardContent>
                         </Card>
@@ -434,7 +434,7 @@ export default function PricingPage() {
                               className="w-full rounded-full"
                               variant={plan.popular ? "default" : "outline"}
                             >
-                              <Link href="/contact">{plan.cta}</Link>
+                              <Link href="/intake">{plan.cta}</Link>
                             </Button>
                           </CardContent>
                         </Card>
@@ -467,7 +467,7 @@ export default function PricingPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/contact">
+                  <Link href="/intake">
                     Schedule Consultation
                     <ArrowRight className="ml-2 size-4" />
                   </Link>

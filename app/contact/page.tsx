@@ -88,7 +88,7 @@ export default function ContactPage() {
               Pricing
             </Link>
             <Link
-              href="/contact"
+              href="/intake"
               className="text-sm font-medium text-foreground transition-colors hover:text-foreground"
             >
               Contact
@@ -100,7 +100,7 @@ export default function ContactPage() {
               <span className="sr-only">Toggle theme</span>
             </Button>
             <Button asChild className="rounded-full">
-              <Link href="/contact">
+              <Link href="/intake">
                 Get Started
                 <ChevronRight className="ml-1 size-4" />
               </Link>
@@ -137,7 +137,7 @@ export default function ContactPage() {
               <Link href="/pricing" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Pricing
               </Link>
-              <Link href="/contact" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="/intake" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Contact
               </Link>
             </div>
@@ -180,12 +180,14 @@ export default function ContactPage() {
               >
                 <Card>
                   <CardContent className="p-6 flex flex-col gap-6 items-center justify-center">
-                    <h2 className="text-2xl font-bold mb-6">Contact Us Directly</h2>
-                    <Button
-                      asChild
-                      size="lg"
-                      className="w-full flex items-center gap-2 rounded-full mb-4"
-                    >
+                    <h2 className="text-2xl font-bold mb-6">Start Your Project Intake</h2>
+                    <Button asChild size="lg" className="w-full flex items-center gap-2 rounded-full mb-4">
+                      <Link href="/intake">
+                        <ChevronRight className="size-5" />
+                        Start Questionnaire
+                      </Link>
+                    </Button>
+                    <Button asChild size="lg" className="w-full flex items-center gap-2 rounded-full mb-4">
                       <a href="tel:6197150028">
                         <Phone className="size-5" />
                         Call Us

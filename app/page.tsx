@@ -90,7 +90,7 @@ export default function HomePage() {
               Pricing
             </Link>
             <Link
-              href="/contact"
+              href="/intake"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               Contact
@@ -102,7 +102,7 @@ export default function HomePage() {
               <span className="sr-only">Toggle theme</span>
             </Button>
             <Button asChild className="rounded-full">
-              <Link href="/contact">
+              <Link href="/intake">
                 Get Started
                 <ChevronRight className="ml-1 size-4" />
               </Link>
@@ -139,12 +139,12 @@ export default function HomePage() {
               <Link href="/pricing" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Pricing
               </Link>
-              <Link href="/contact" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="/intake" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Contact
               </Link>
               <div className="flex flex-col gap-2 pt-2 border-t">
                 <Button asChild className="rounded-full">
-                  <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
+                  <Link href="/intake" onClick={() => setMobileMenuOpen(false)}>
                     Get Started
                     <ChevronRight className="ml-1 size-4" />
                   </Link>
@@ -185,7 +185,7 @@ export default function HomePage() {
                   </Link>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="rounded-full h-12 px-8 text-base bg-transparent">
-                  <Link href="/contact">Get in Touch</Link>
+                  <Link href="/intake">Get in Touch</Link>
                 </Button>
               </div>
             </motion.div>
@@ -280,7 +280,7 @@ export default function HomePage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mt-4">
                 <Button asChild size="lg" variant="secondary" className="rounded-full h-12 px-8 text-base">
-                  <Link href="/contact">
+                  <Link href="/intake">
                     Schedule Consultation
                     <ArrowRight className="ml-2 size-4" />
                   </Link>

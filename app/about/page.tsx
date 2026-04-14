@@ -99,7 +99,7 @@ export default function AboutPage() {
               Pricing
             </Link>
             <Link
-              href="/contact"
+              href="/intake"
               className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               Contact
@@ -111,7 +111,7 @@ export default function AboutPage() {
               <span className="sr-only">Toggle theme</span>
             </Button>
             <Button asChild className="rounded-full">
-              <Link href="/contact">
+              <Link href="/intake">
                 Get Started
                 <ChevronRight className="ml-1 size-4" />
               </Link>
@@ -148,7 +148,7 @@ export default function AboutPage() {
               <Link href="/pricing" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Pricing
               </Link>
-              <Link href="/contact" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="/intake" className="py-2 text-sm font-medium" onClick={() => setMobileMenuOpen(false)}>
                 Contact
               </Link>
             </div>
@@ -295,7 +295,7 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="rounded-full">
-                  <Link href="/contact">
+                  <Link href="/intake">
                     Get in Touch
                     <ArrowRight className="ml-2 size-4" />
                   </Link>
